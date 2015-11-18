@@ -64,7 +64,7 @@
 Summary: PostgreSQL client programs
 Name: %{?scl_prefix}postgresql
 %global majorversion 9.4
-Version: 9.4.4
+Version: 9.4.5
 Release: 1%{?dist}
 
 # The PostgreSQL license is very similar to other MIT licenses, but the OSI
@@ -1135,6 +1135,10 @@ cd -
 %endif
 
 %changelog
+* Wed Oct 21 2015 Pavel Raiskup <praiskup@redhat.com> - 9.4.5-1
+- update to 9.4.5 per release notes
+  http://www.postgresql.org/docs/9.4/static/release-9-4-5.html
+
 * Mon Jun 15 2015 Jozef Mlich <jmlich@redhat.com> - 9.4.4-1
 - rebase to 9.4.4 due to security issues
   CVE-2015-3165 CVE-2015-3167 CVE-2015-3166
